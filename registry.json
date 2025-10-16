@@ -1,0 +1,12 @@
+{
+    "name": "tree-input",
+    "type": "components:ui",
+    "files": [
+      {
+        "path": "components/ui/tree-input.tsx",
+        "content": "https://raw.githubusercontent.com/your-org/shadcn-components/main/components/ui/tree-input.tsx"
+      }
+    ],
+    "dependencies": ["@dnd-kit/core", "@dnd-kit/sortable", "@dnd-kit/utilities"]
+  }
+  
